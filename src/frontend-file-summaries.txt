@@ -1,0 +1,7 @@
+{
+  "frontend/src/components/GuildManagementGame.tsx": "Main guild management game component with Internet Identity authentication, complete game mechanics including AI-powered NPCs (guild advisor and event narrator), context-aware advice system, and visual integration of AI interactions throughout gameplay.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for user profile management, game state persistence, AI advice interactions, and event recording with proper error handling and cache invalidation.",
+  "frontend/src/components/LoginButton.tsx": "Reusable login/logout button component with Internet Identity integration, loading states, and proper error handling.",
+  "frontend/src/components/ProfileSetup.tsx": "Modal dialog for first-time user profile setup, prompting authenticated users to enter their name before starting the game.",
+  "frontend/src/components/AIAdvisorPanel.tsx": "AI-powered guild advisor panel component that displays context-aware strategic advice based on current guild state, with NPC portrait and real-time guild statistics."
+}

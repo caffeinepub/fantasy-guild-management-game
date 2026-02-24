@@ -1,0 +1,15 @@
+service : {
+  getGuildMembers: () -> (vec record {
+                                text;
+                                text;
+                              });
+  getMissions: () -> (vec record {
+                            text;
+                            text;
+                          });
+  getResources: () -> (vec record {
+                             text;
+                             nat;
+                           });
+  initializeGuild: () -> ();
+}
